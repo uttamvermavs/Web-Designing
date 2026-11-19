@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment-17</title>
+</head>
+<body>
+          <p style="color: rgb(3, 3, 173);font-family: Arial, Helvetica, sans-serif;"><b>Assignment:17- Form Attributes and Input Validation </b></p>
+    <P><B>Aim:</B>To apply method,action,required,pattern,min,max and length validation.</P>
+    <p style="color: rgb(33, 137, 4);"><b>Output:</b></p> 
+
+    <div style="border: 1px solid  rgb(33, 137, 4); padding: 20px 30px; margin-top: 10px; ">
+        <input type="text" placeholder="Full Name"><br><br>
+         <input type="text" placeholder="your@college.edu"><br><br>
+          <input type="text" placeholder="10-digit mobile no:"><br><br>
+           <input type="text" placeholder="Min 6 character"><br><br>
+           <input type="number" name="age" placeholder="Age (17)" min="17" max="30" required>
+        <button type="button">Register</button>
+    </div>
+    <p style="font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;"><b>Validation message shown by the browser: </b></p>
+    <ul>
+        <li>Empty Field : "Please Fill out these field".</li>
+        <li>Email abc:"Please include an '@'in the email address".</li>
+        <li>Mobile 12345:"Enter exactly 10 digits".</li>
+        <li>Password of 4 Characters : a minimum length message.</li>
+        <li>Age35:"Value must be less than or equal to 30"</li>
+        <li>All Valid: a POST request goes to submit.php</li>
+    </ul>
+</body>
+</html>
