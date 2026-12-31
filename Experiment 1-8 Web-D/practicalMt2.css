@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #2b2b2b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.main-box {
+    width: 900px;
+    max-width: 100%;
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Header */
+.header {
+    background: linear-gradient(to right, #1e1e9e, #3f28b0);
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.cap-icon {
+    font-size: 32px;
+}
+
+.divider {
+    font-size: 28px;
+    opacity: 0.7;
+}
+
+.header h2 {
+    font-size: 28px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+/* Cards Layout */
+.courses-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px;
+    background-color: #f4f6fc;
+}
+
+.card {
+    flex: 1;
+    border-radius: 12px;
+    padding: 20px 15px;
+    text-align: center;
+    border: 1px solid #d1d5db;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Individual Card Backgrounds */
+.card-web {
+    background: linear-gradient(to bottom, #dff1ff, #e8f5ff);
+}
+
+.card-data {
+    background: linear-gradient(to bottom, #dce6ff, #eef2ff);
+}
+
+.card-java {
+    background: linear-gradient(to bottom, #cfeab8, #edf7e4);
+}
+
+/* Icons / Image Placeholders */
+.img-box {
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.laptop-icon {
+    background-color: #0b4f8c;
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: bold;
+    padding: 18px 28px;
+    border-radius: 8px;
+    border-bottom: 8px solid #1a2a44;
+    font-family: monospace;
+}
+
+.chart-icon {
+    font-size: 60px;
+}
+
+.java-icon {
+    font-size: 48px;
+    color: #2c6eb5;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.java-icon span {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d9534f;
+    font-family: Georgia, serif;
+}
+
+/* Card Text */
+.card h3 {
+    font-size: 19px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.info {
+    font-size: 15px;
+    color: #334155;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.price {
+    font-size: 18px;
+    color: #0f172a;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.desc {
+    font-size: 13px;
+    color: #334155;
+    margin-bottom: 18px;
+    line-height: 1.4;
+    min-height: 38px;
+}
+
+/* Button */
+.enroll-btn {
+    width: 90%;
+    padding: 10px;
+    background: linear-gradient(to right, #3a23a5, #5632c9);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.enroll-btn:hover {
+    background: linear-gradient(to right, #2a1880, #4224a3);
+    transform: translateY(-2px);
+}

@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RailPulse: a concept railway booking and live train hub built with pure HTML and CSS.">
+  <title>RailPulse | Modern Express Railway Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="logo" aria-label="RailPulse home">
+        <span class="logo-icon" aria-hidden="true"><span class="bolt"></span></span>
+        <span>Rail<em>Pulse</em></span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#book">Book Ticket</a>
+        <a href="#live">Live Status</a>
+        <a href="#trains">Trains</a>
+        <a href="#routes">Routes</a>
+        <a href="#support">Support</a>
+      </nav>
+      <a href="#support" class="btn btn-glow">PNR Status</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="live-badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Live Network • 13,000+ Daily Trains
+        </p>
+        <h1>Smarter, Faster Rail Journeys <span class="gradient-text">Across India.</span></h1>
+        <p class="hero-sub">Search trains, compare classes and follow your journey from one calm, fast hub.</p>
+
+        <div class="route-line" aria-label="Featured route: New Delhi to Kanpur to Prayagraj to Varanasi">
+          <span class="route-glow" aria-hidden="true"></span>
+          <span class="stop"><b>NDLS</b><small>New Delhi</small></span>
+          <span class="stop"><b>CNB</b><small>Kanpur</small></span>
+          <span class="stop"><b>PRYJ</b><small>Prayagraj</small></span>
+          <span class="stop"><b>BSB</b><small>Varanasi</small></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SEARCH WIDGET ========== -->
+    <section class="search-wrap" id="book" aria-labelledby="search-title">
+      <div class="container">
+        <form class="search-card" action="#trains" method="get">
+          <div class="search-head">
+            <h2 id="search-title">Find your train</h2>
+            <span class="chip">IRCTC-style concept</span>
+          </div>
+
+          <label class="field">
+            <span>From Station</span>
+            <input type="text" name="from" list="stations" value="New Delhi - NDLS" required>
+          </label>
+
+          <label class="field">
+            <span>To Station</span>
+            <input type="text" name="to" list="stations" value="Varanasi Jn - BSB" required>
+          </label>
+
+          <label class="field">
+            <span>Journey Date</span>
+            <input type="date" name="date" value="2026-12-24" min="2026-12-23" required>
+          </label>
+
+          <label class="field">
+            <span>Travel Class</span>
+            <select name="class">
+              <option value="1A">1A • AC First Class</option>
+              <option value="2A">2A • AC 2 Tier</option>
+              <option value="3A">3A • AC 3 Tier</option>
+              <option value="CC" selected>CC • AC Chair Car</option>
+              <option value="SL">SL • Sleeper</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Quota</span>
+            <select name="quota">
+              <option value="GN">General</option>
+              <option value="TQ">Tatkal</option>
+              <option value="LD">Ladies</option>
+            </select>
+          </label>
+
+          <button type="submit" class="btn btn-primary">Search Trains →</button>
+
+          <datalist id="stations">
+            <option value="New Delhi - NDLS"></option>
+            <option value="Varanasi Jn - BSB"></option>
+            <option value="Howrah Jn - HWH"></option>
+            <option value="Mumbai Central - MMCT"></option>
+            <option value="Rani Kamalapati - RKMP"></option>
+            <option value="Kanpur Central - CNB"></option>
+          </datalist>
+        </form>
+      </div>
+    </section>
+
+    <!-- ========== MARQUEE ========== -->
+    <section class="ticker" id="routes" aria-label="Iconic trains and corridors">
+      <div class="ticker-track">
+        <ul class="ticker-group">
+          <li>Vande Bharat Express</li>
+          <li>Rajdhani Express</li>
+          <li>Shatabdi Express</li>
+          <li>Tejas Express</li>
+          <li>Duronto Express</li>
+          <li>Gatimaan Express</li>
+        </ul>
+        <ul class="ticker-group" aria-hidden="true">
+          <li>Vande Bharat Express</li>
+          <li>Rajdhani Express</li>
+          <li>Shatabdi Express</li>
+          <li>Tejas Express</li>
+          <li>Duronto Express</li>
+          <li>Gatimaan Express</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== TRAIN CARDS ========== -->
+    <section class="section" id="trains">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Popular Trains</p>
+          <h2>Live availability, boarding-pass clear</h2>
+          <p>Sample timings and status for design preview. Confirm real schedules with Indian Railways.</p>
+        </div>
+
+        <div class="train-grid">
+
+          <article class="train-card">
+            <div class="card-top">
+              <div>
+                <span class="train-no">22436</span>
+                <h3>Vande Bharat Express</h3>
+              </div>
+              <span class="status on-time">On Time</span>
+            </div>
+            <div class="timeline">
+              <div class="point">
+                <strong>06:00</strong>
+                <span>New Delhi</span>
+              </div>
+              <div class="duration">
+                <small>8h 00m</small>
+                <span class="track" aria-hidden="true"></span>
+              </div>
+              <div class="point end">
+                <strong>14:00</strong>
+                <span>Varanasi Jn</span>
+              </div>
+            </div>
+            <div class="tear" aria-hidden="true"></div>
+            <div class="card-bottom">
+              <ul class="badges">
+                <li>CC</li>
+                <li>EC</li>
+              </ul>
+              <a href="#bk-22436" class="btn btn-book">Book Now</a>
+            </div>
+          </article>
+
+          <article class="train-card">
+            <div class="card-top">
+              <div>
+                <span class="train-no">12302</span>
+                <h3>Howrah Rajdhani</h3>
+              </div>
+              <span class="status on-time">On Time</span>
+            </div>
+            <div class="timeline">
+              <div class="point">
+                <strong>16:50</strong>
+                <span>New Delhi</span>
+              </div>
+              <div class="duration">
+                <small>17h 05m</small>
+                <span class="track" aria-hidden="true"></span>
+              </div>
+              <div class="point end">
+                <strong>09:55 <sup>+1</sup></strong>
+                <span>Howrah Jn</span>
+              </div>
+            </div>
+            <div class="tear" aria-hidden="true"></div>
+            <div class="card-bottom">
+              <ul class="badges">
+                <li>1A</li>
+                <li>2A</li>
+                <li>3A</li>
+              </ul>
+              <a href="#bk-12302" class="btn btn-book">Book Now</a>
+            </div>
+          </article>
+
+          <article class="train-card">
+            <div class="card-top">
+              <div>
+                <span class="train-no">12002</span>
+                <h3>Bhopal Shatabdi</h3>
+              </div>
+              <span class="status delayed">Delayed 10m</span>
+            </div>
+            <div class="timeline">
+              <div class="point">
+                <strong>06:00</strong>
+                <span>New Delhi</span>
+              </div>
+              <div class="duration">
+                <small>8h 40m</small>
+                <span class="track" aria-hidden="true"></span>
+              </div>
+              <div class="point end">
+                <strong>14:40</strong>
+                <span>Rani Kamalapati</span>
+              </div>
+            </div>
+            <div class="tear" aria-hidden="true"></div>
+            <div class="card-bottom">
+              <ul class="badges">
+                <li>CC</li>
+                <li>EC</li>
+              </ul>
+              <a href="#bk-12002" class="btn btn-book">Book Now</a>
+            </div>
+          </article>
+
+          <article class="train-card">
+            <div class="card-top">
+              <div>
+                <span class="train-no">12952</span>
+                <h3>Mumbai Rajdhani</h3>
+              </div>
+              <span class="status on-time">On Time</span>
+            </div>
+            <div class="timeline">
+              <div class="point">
+                <strong>16:55</strong>
+                <span>New Delhi</span>
+              </div>
+              <div class="duration">
+                <small>15h 40m</small>
+                <span class="track" aria-hidden="true"></span>
+              </div>
+              <div class="point end">
+                <strong>08:35 <sup>+1</sup></strong>
+                <span>Mumbai Central</span>
+              </div>
+            </div>
+            <div class="tear" aria-hidden="true"></div>
+            <div class="card-bottom">
+              <ul class="badges">
+                <li>1A</li>
+                <li>2A</li>
+                <li>3A</li>
+              </ul>
+              <a href="#bk-12952" class="btn btn-book">Book Now</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BOOKING FLOW (CSS only) ========== -->
+    <section class="section booking" id="booking">
+      <span class="anchor" id="bk-22436"></span><span class="anchor" id="bk-12302"></span><span class="anchor" id="bk-12002"></span><span class="anchor" id="bk-12952"></span>
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Book Your Seat</p>
+          <h2>Three steps to your boarding pass</h2>
+          <p>Demo booking only. No ticket is issued and no payment is taken.</p>
+        </div>
+
+        <div class="book-card">
+          <input type="radio" name="step" id="step1" class="step-radio" checked>
+          <label for="step1" class="step-tab">1. Seats</label>
+          <input type="radio" name="step" id="step2" class="step-radio">
+          <label for="step2" class="step-tab">2. Passenger</label>
+          <input type="radio" name="step" id="step3" class="step-radio">
+          <label for="step3" class="step-tab">3. Ticket</label>
+
+          <div class="chosen"><p class="tn tn-22436"><b>22436 Vande Bharat Express</b><span>New Delhi → Varanasi Jn • CC • ₹1,750 per seat (sample)</span></p><p class="tn tn-12302"><b>12302 Howrah Rajdhani</b><span>New Delhi → Howrah Jn • 3A • ₹2,900 per seat (sample)</span></p><p class="tn tn-12002"><b>12002 Bhopal Shatabdi</b><span>New Delhi → Rani Kamalapati • CC • ₹1,600 per seat (sample)</span></p><p class="tn tn-12952"><b>12952 Mumbai Rajdhani</b><span>New Delhi → Mumbai Central • 3A • ₹2,800 per seat (sample)</span></p></div>
+
+          <div class="panel panel-1">
+            <p class="hint">Tap to choose your seats. Orange means selected.</p>
+            <div class="seat-map"><label class="seat"><input type="checkbox" id="seat1"><span>1</span></label><label class="seat"><input type="checkbox" id="seat2"><span>2</span></label><label class="seat"><input type="checkbox" id="seat3"><span>3</span></label><label class="seat"><input type="checkbox" id="seat4"><span>4</span></label><label class="seat"><input type="checkbox" id="seat5"><span>5</span></label><label class="seat"><input type="checkbox" id="seat6"><span>6</span></label><label class="seat"><input type="checkbox" id="seat7"><span>7</span></label><label class="seat"><input type="checkbox" id="seat8"><span>8</span></label><label class="seat"><input type="checkbox" id="seat9"><span>9</span></label><label class="seat"><input type="checkbox" id="seat10"><span>10</span></label><label class="seat"><input type="checkbox" id="seat11"><span>11</span></label><label class="seat"><input type="checkbox" id="seat12"><span>12</span></label><label class="seat"><input type="checkbox" id="seat13"><span>13</span></label><label class="seat"><input type="checkbox" id="seat14"><span>14</span></label><label class="seat"><input type="checkbox" id="seat15"><span>15</span></label><label class="seat"><input type="checkbox" id="seat16"><span>16</span></label><label class="seat"><input type="checkbox" id="seat17"><span>17</span></label><label class="seat"><input type="checkbox" id="seat18"><span>18</span></label><label class="seat"><input type="checkbox" id="seat19"><span>19</span></label><label class="seat"><input type="checkbox" id="seat20"><span>20</span></label><label class="seat"><input type="checkbox" id="seat21"><span>21</span></label><label class="seat"><input type="checkbox" id="seat22"><span>22</span></label><label class="seat"><input type="checkbox" id="seat23"><span>23</span></label><label class="seat"><input type="checkbox" id="seat24"><span>24</span></label></div>
+            <p class="total">Sample total: </p>
+            <p class="need need-seat">Select at least one seat to continue.</p>
+            <label for="step2" class="btn btn-primary next-1">Continue →</label>
+          </div>
+
+          <div class="panel panel-2">
+            <div class="pax">
+              <label>Full name<input type="text" autocomplete="name" required></label>
+              <label>Age<input type="number" min="1" max="120" required></label>
+              <label>Mobile (10 digits)<input type="tel" pattern="[0-9]{10}" maxlength="10" required></label>
+            </div>
+            <p class="need need-pax">Fill in all three fields to continue.</p>
+            <div class="actions">
+              <label for="step1" class="btn btn-book">← Back</label>
+              <label for="step3" class="btn btn-primary next-2">View Ticket →</label>
+            </div>
+          </div>
+
+          <div class="panel panel-3">
+            <p class="need need-all">Choose a seat and complete passenger details first.</p>
+            <div class="pass">
+              <p class="eyebrow">RailPulse • Demo boarding pass</p>
+              <p>Selected seats</p>
+              <ul class="pass-seats"><li class="chip-1">1</li><li class="chip-2">2</li><li class="chip-3">3</li><li class="chip-4">4</li><li class="chip-5">5</li><li class="chip-6">6</li><li class="chip-7">7</li><li class="chip-8">8</li><li class="chip-9">9</li><li class="chip-10">10</li><li class="chip-11">11</li><li class="chip-12">12</li><li class="chip-13">13</li><li class="chip-14">14</li><li class="chip-15">15</li><li class="chip-16">16</li><li class="chip-17">17</li><li class="chip-18">18</li><li class="chip-19">19</li><li class="chip-20">20</li><li class="chip-21">21</li><li class="chip-22">22</li><li class="chip-23">23</li><li class="chip-24">24</li></ul>
+              <p class="total">Sample total: </p>
+              <p class="hint">Not valid for travel.</p>
+            </div>
+            <label for="step2" class="btn btn-book">← Edit details</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BENTO SERVICES ========== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Quick Services</p>
+          <h2>Everything for the journey</h2>
+        </div>
+
+        <div class="bento">
+          <a href="#support" class="tile wide tile-orange">
+            <span class="tile-icon" aria-hidden="true">🎫</span>
+            <h3>PNR Enquiry</h3>
+            <p>Check booking, waitlist and coach details with your 10-digit PNR.</p>
+            <span class="tile-link">Check PNR →</span>
+          </a>
+
+          <article class="tile wide tile-cyan" id="live">
+            <span class="tile-icon" aria-hidden="true">📡</span>
+            <h3>Live Train Running</h3>
+            <p><span class="pulse-dot" aria-hidden="true"></span> 22436 Vande Bharat • sample position between Kanpur and Prayagraj</p>
+            <div class="progress" role="img" aria-label="Sample journey progress: 62 percent">
+              <span></span>
+            </div>
+          </article>
+
+          <article class="tile">
+            <span class="tile-icon" aria-hidden="true">🚃</span>
+            <h3>Coach Position</h3>
+            <p>Know where to stand before the train arrives.</p>
+            <ol class="coaches" aria-label="Sample coach order">
+              <li>ENG</li>
+              <li>C1</li>
+              <li class="mine">C2</li>
+              <li>E1</li>
+            </ol>
+          </article>
+
+          <article class="tile">
+            <span class="tile-icon" aria-hidden="true">🍱</span>
+            <h3>E-Catering / Meals</h3>
+            <p>Pre-order fresh meals and have them delivered to your seat.</p>
+          </article>
+
+          <article class="tile">
+            <span class="tile-icon" aria-hidden="true">⚡</span>
+            <h3>Tatkal Booking Guide</h3>
+            <p>Opens one day before the train leaves its origin: AC at 10:00, non-AC at 11:00.</p>
+          </article>
+
+          <article class="tile">
+            <span class="tile-icon" aria-hidden="true">↩️</span>
+            <h3>Refund Rules</h3>
+            <p>Refunds depend on class, ticket status and cancellation time. Check current rules before cancelling.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STATS ========== -->
+    <section class="stats" aria-label="Station and track highlights">
+      <div class="container stats-grid">
+        <div class="stat">
+          <strong>68,000+ <small>km</small></strong>
+          <span>Track Network</span>
+        </div>
+        <div class="stat">
+          <strong>7,300+</strong>
+          <span>Stations</span>
+        </div>
+        <div class="stat">
+          <strong>24×7</strong>
+          <span>RailMadad Support • Dial 139</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PNR / SUPPORT ========== -->
+    <section class="section" id="support">
+      <div class="container">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span></span><span></span><span></span>
+            <p>railpulse://pnr-lookup</p>
+          </div>
+          <form class="terminal-body" action="#pnr-result" method="get">
+            <label for="pnr">Enter your 10-digit PNR</label>
+            <div class="terminal-row">
+              <span class="prompt" aria-hidden="true">&gt;_</span>
+              <input type="text" id="pnr" name="pnr" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="0000000000" title="Enter exactly 10 digits" required>
+              <button type="submit" class="btn btn-primary">Check Status</button>
+            </div>
+            <p class="pnr-result" id="pnr-result">Demo only: this concept page has no live PNR data. Use official Indian Railways services or call 139.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="logo">
+          <span class="logo-icon" aria-hidden="true"><span class="bolt"></span></span>
+          <span>Rail<em>Pulse</em></span>
+        </a>
+        <p>Modern Express Railway Hub. An independent design concept, not affiliated with IRCTC or Indian Railways.</p>
+      </div>
+      <div>
+        <h4>Travel</h4>
+        <a href="#book">Book Ticket</a>
+        <a href="#trains">Popular Trains</a>
+        <a href="#routes">Routes</a>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <a href="#live">Live Status</a>
+        <a href="#support">PNR Status</a>
+        <a href="#services">All Services</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#support">Support</a>
+        <a href="#services">Refund Rules</a>
+        <a href="tel:139">RailMadad 139</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 RailPulse — Concept UI built with pure HTML &amp; CSS</p>
+  </footer>
+
+</body>
+</html>
